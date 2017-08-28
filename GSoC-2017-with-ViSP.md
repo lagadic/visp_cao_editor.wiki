@@ -62,5 +62,8 @@ Features:
 **PULL REQUEST 2**: [Commits](https://github.com/lagadic/visp_cao_editor/pull/23/commits) [Conversations](https://github.com/lagadic/visp_cao_editor/pull/23)
 
 _Tested on Qt Version: 5.9.1_
-**Improvements and future work:** _to be filled_
+
+**Improvements and future work:**
+* Finishing remaining tasks mentioned in [PR#23](https://github.com/lagadic/visp_cao_editor/pull/23).
+
 
