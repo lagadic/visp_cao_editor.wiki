@@ -32,9 +32,9 @@ This Addon helps to export a blender scene to visp `.cao` format. The Addon cons
 
 
 
-* **PULL REQUEST for Export Addon**: [Commits](https://github.com/lagadic/visp_cao_editor/pull/16/commits) [Conversation](https://github.com/lagadic/visp_cao_editor/pull/16)
+* **PULL REQUEST for Export Addon**: [\[Commits\]](https://github.com/lagadic/visp_cao_editor/pull/16/commits) [\[Conversation\]](https://github.com/lagadic/visp_cao_editor/pull/16)
 
-* **PULL REQUEST for Import Addon**: [Commits](https://github.com/lagadic/visp_cao_editor/pull/18)
+* **PULL REQUEST for Import Addon**: [\[Commits\]](https://github.com/lagadic/visp_cao_editor/pull/18)
 
 _Tested on Blender Version: 2.69, 2.76 and 2.78._
 
@@ -57,9 +57,9 @@ Features:
 ![1](https://user-images.githubusercontent.com/11690674/29752061-79723eba-8b74-11e7-869f-92d589a93e75.png)
 ![2](https://user-images.githubusercontent.com/11690674/29752062-79b8441e-8b74-11e7-9ea4-1b4e94f25910.png)
 
-**PULL REQUEST 1 for Qt Application**: [Commits](https://github.com/lagadic/visp_cao_editor/pull/20/commits) [Conversations](https://github.com/lagadic/visp_cao_editor/pull/20)
+**PULL REQUEST 1 for Qt Application**: [\[Commits\]](https://github.com/lagadic/visp_cao_editor/pull/20/commits) [\[Conversations\]](https://github.com/lagadic/visp_cao_editor/pull/20)
 
-**PULL REQUEST 2**: [Commits](https://github.com/lagadic/visp_cao_editor/pull/23/commits) [Conversations](https://github.com/lagadic/visp_cao_editor/pull/23)
+**PULL REQUEST 2**: [\[Commits\]](https://github.com/lagadic/visp_cao_editor/pull/23/commits) [\[Conversations\]](https://github.com/lagadic/visp_cao_editor/pull/23)
 
 _Tested on Qt Version: 5.9.1_
 
