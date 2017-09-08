@@ -15,7 +15,7 @@ specific characteristics to a face or a line such as a label or a level of detai
 
 Link to **Visp Gsoc Wiki** : https://github.com/lagadic/visp/wiki/GSoC_2017
 
-Link to **Project Proposal** : [Proposal.pdf](https://storage.googleapis.com/summerofcode-prod.appspot.com/gsoc/core_project/doc/5689602699427840_1491149273_ViSPProposal.pdf?Expires=1503877943&GoogleAccessId=summerofcode-prod%40appspot.gserviceaccount.com&Signature=lVwPs7vdlIAMP1FsnWQyb39r7nifXGT2CaqPyOm%2BBHfZI6hrqmSEu00SVmvh14l3G29avIaZh4nARJZbKyrxkrsMR3AyhHWED%2BYKsUR%2FOxyMQUaNs0Pc9oewdoh2Of6Uasv9h3eDd%2BFgmurfgE4RPnR1yFLPdqtuua9QKfZhXFyMoMtNXOXDYa0pAm1KYhgSGSRXu5%2B8tqovkzbydJQHUSCeOljUlXpU3CZVhmsO40i0TBi99u0tCIOwnLw%2FvqxcP3tSv6MpFMrNecJP7xAaa9HvklPksaKEReBXToBcKDNljZ4OFY79VGpx3GZQFZUjTcCC%2FlI4wL9OoU%2FOxGgx%2Fw%3D%3D)
+Link to **Project Proposal** : [Proposal.pdf](https://storage.googleapis.com/summerofcode-prod.appspot.com/gsoc/core_project/doc/5689602699427840_1491149273_ViSPProposal.pdf?Expires=1504954483&GoogleAccessId=summerofcode-prod%40appspot.gserviceaccount.com&Signature=krMEynXJC5S14npS5IunnYVKtQc0KHOh9H60x4Xc8Doqy7mAT9kAAl4yczqIhXNrnCsp62YYmRHNQpcGzIJWiJxFs9BLEoFbL4L%2FkdqUXudKX6OLvmBDVpZcjW1nqk%2BN44vaxO3cAzQCTzUNmrppSv2D0fbkVOWYOejim3Rnm6YxaKaZYiNaqnyqUFfNWgbvtjlDMYVg5YYzRHisMCUGX5zu6heXyEv1TlN8mBr%2BS7D%2FiTv56Ib2K1FfLAMqEFhwECZ%2BRFBOLABWSZqSHWHMKybjjEUDz0LUHdCluIUPS%2FXxTy8oEFOdGEv9lTHI0v7nf4NK2oXO9fnHX2MqcC7Epw%3D%3D)
 
 
 ## Features Implemented during GSoC
